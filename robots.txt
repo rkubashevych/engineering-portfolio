@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rkubashevych.github.io/engineering-portfolio/sitemap.xml
